@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">My login app</string>
+    <string name="title_home">Home</string>
+    <string name="title_history">History</string>
+    <string name="title_profile">Profile</string>
+    <string name="hello_nikhil">Hello Nikhil</string>
+    <string name="medication_history">Medication History</string>
+    <string name="add_medication">Add Medication</string>
+    <string name="logout">Logout</string>
+    <string name="saved">Saved</string>
 </resources>
